@@ -1,0 +1,20 @@
+{
+  "name": "AURELIS Markets",
+  "short_name": "AURELIS",
+  "description": "Phòng tập đầu tư với vốn ảo, dữ liệu thị trường tham khảo và các chiến lược tự động mô phỏng.",
+  "lang": "vi",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060a0e",
+  "theme_color": "#070b10",
+  "categories": ["finance", "education"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
